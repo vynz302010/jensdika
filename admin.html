@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Jensdika</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #8B5A2B;
+            background-image: url('bg.jpg'); /* Pastikan file background sama dengan index */
+            background-size: cover;
+            background-attachment: fixed;
+            background-blend-mode: multiply;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-white font-sans p-4 md:p-8">
+
+    <!-- Container Admin -->
+    <div class="max-w-7xl mx-auto">
+        
+        <!-- Header Section -->
+        <div class="flex flex-col sm:flex-row justify-between items-center bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 shadow-xl mb-8 gap-4">
+            <div>
+                <h1 class="text-2xl sm:text-3xl font-black tracking-wide">Data Pendaftar Jensdika</h1>
+                <p class="text-sm text-white/80 mt-1">Dashboard manajemen calon anggota baru</p>
+            </div>
+            <a href="index.html" class="bg-red-800/80 hover:bg-red-700 text-white px-5 py-2.5 rounded-lg text-sm font-semibold shadow-md transition-all">
+                 Logout
+            </a>
+        </div>
+
+        <!-- Tabel Data Section (Glassmorphism) -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 shadow-2xl w-full">
+            
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-xl font-bold">Daftar Calon Anggota (Dummy)</h2>
+                <span class="bg-[#c29b74] text-black px-3 py-1 rounded-full text-xs font-bold">Total: 5</span>
+            </div>
+
+            <!-- Wrapper Tabel Responsif -->
+            <div class="overflow-x-auto rounded-xl border border-white/20">
+                <table class="w-full text-left border-collapse whitespace-nowrap">
+                    <thead>
+                        <tr class="bg-[#4a3329]/80 text-white/90 text-sm tracking-wide">
+                            <th class="p-4 font-semibold border-b border-white/10">No</th>
+                            <th class="p-4 font-semibold border-b border-white/10">Nama Lengkap</th>
+                            <th class="p-4 font-semibold border-b border-white/10">No. HP</th>
+                            <th class="p-4 font-semibold border-b border-white/10">Jurusan</th>
+                            <th class="p-4 font-semibold border-b border-white/10 text-center">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm">
+                        <!-- Baris Data 1 -->
+                        <tr class="border-b border-white/10 hover:bg-white/5 transition-colors">
+                            <td class="p-4">1</td>
+                            <td class="p-4 font-medium">tesss</td>
+                            <td class="p-4">081234567890</td>
+                            <td class="p-4"><span class="bg-blue-900/50 text-blue-200 px-2.5 py-1 rounded-md text-xs font-semibold">PPLG</span></td>
+                            <td class="p-4 text-center">
+                                <button class="text-amber-400 hover:text-amber-300 mx-1">Edit</button>
+                                <button class="text-red-400 hover:text-red-300 mx-1">Hapus</button>
+                            </td>
+                        </tr>
+                        <!-- Baris Data 2 -->
+                        <tr class="border-b border-white/10 hover:bg-white/5 transition-colors">
+                            <td class="p-4">2</td>
+                            <td class="p-4 font-medium">ajil</td>
+                            <td class="p-4">089876543210</td>
+                            <td class="p-4"><span class="bg-green-900/50 text-green-200 px-2.5 py-1 rounded-md text-xs font-semibold">TPFL</span></td>
+                            <td class="p-4 text-center">
+                                <button class="text-amber-400 hover:text-amber-300 mx-1">Edit</button>
+                                <button class="text-red-400 hover:text-red-300 mx-1">Hapus</button>
+                            </td>
+                        </tr>
+                        <!-- Baris Data 3 -->
+                        <tr class="border-b border-white/10 hover:bg-white/5 transition-colors">
+                            <td class="p-4">3</td>
+                            <td class="p-4 font-medium">panji</td>
+                            <td class="p-4">085611223344</td>
+                            <td class="p-4"><span class="bg-purple-900/50 text-purple-200 px-2.5 py-1 rounded-md text-xs font-semibold">Broadcast</span></td>
+                            <td class="p-4 text-center">
+                                <button class="text-amber-400 hover:text-amber-300 mx-1">Edit</button>
+                                <button class="text-red-400 hover:text-red-300 mx-1">Hapus</button>
+                            </td>
+                        </tr>
+                        <!-- Baris Data 4 -->
+                        <tr class="border-b border-white/10 hover:bg-white/5 transition-colors">
+                            <td class="p-4">4</td>
+                            <td class="p-4 font-medium">ardan</td>
+                            <td class="p-4">081199887766</td>
+                            <td class="p-4"><span class="bg-orange-900/50 text-orange-200 px-2.5 py-1 rounded-md text-xs font-semibold">TO</span></td>
+                            <td class="p-4 text-center">
+                                <button class="text-amber-400 hover:text-amber-300 mx-1">Edit</button>
+                                <button class="text-red-400 hover:text-red-300 mx-1">Hapus</button>
+                            </td>
+                        </tr>
+                        <!-- Baris Data 5 -->
+                        <tr class="hover:bg-white/5 transition-colors">
+                            <td class="p-4">5</td>
+                            <td class="p-4 font-medium">fauzi</td>
+                            <td class="p-4">082233445566</td>
+                            <td class="p-4"><span class="bg-pink-900/50 text-pink-200 px-2.5 py-1 rounded-md text-xs font-semibold">Animasi</span></td>
+                            <td class="p-4 text-center">
+                                <button class="text-amber-400 hover:text-amber-300 mx-1">Edit</button>
+                                <button class="text-red-400 hover:text-red-300 mx-1">Hapus</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>

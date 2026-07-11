@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jensdika Pramuka</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #8B5A2B;
+            background-image: url('bg.jpg');
+            background-size: cover;
+            background-blend-mode: multiply;
+        }
+        .scrabble-letter {
+            background: linear-gradient(135deg, #e3c498, #c69c6d);
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-white font-sans flex flex-col items-center p-4 sm:p-8 relative">
+
+    <!-- Tombol Menuju Page Admin di Pojok Kanan Atas -->
+    <div class="absolute top-4 right-4 sm:top-8 sm:right-8 z-50">
+        <button onclick="loginAdmin()" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white text-xs sm:text-sm font-semibold py-2 px-4 rounded-full shadow-lg transition-all duration-300">
+             Login Admin
+        </button>
+    </div>
+
+    <!-- Container Utama -->
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-12 lg:gap-16 items-center justify-between w-full mt-10 lg:mt-0 lg:flex-1">
+
+        <!-- KIRI: Logo, Judul & Galeri -->
+        <div class="flex-1 flex flex-col items-center w-full">
+            <div class="flex items-center justify-center gap-3 sm:gap-5 mb-5 w-full">
+                <img src="l2.png" alt="Logo Kiri" class="w-12 sm:w-16 h-auto object-contain drop-shadow-md">
+                <div class="flex gap-1.5 sm:gap-2">
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">J</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">E</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">N</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">S</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">D</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">I</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">K</div>
+                    <div class="scrabble-letter w-9 h-11 sm:w-14 sm:h-16 flex items-center justify-center text-black font-extrabold text-lg sm:text-3xl rounded-sm">A</div>
+                </div>
+                <img src="l1 (1).png" alt="Logo Kanan" class="w-12 sm:w-16 h-auto object-contain drop-shadow-md">
+            </div>
+
+            <div class="bg-[#c29b74] text-black font-bold px-6 py-2 rounded-lg mb-10 shadow-md text-xs sm:text-sm text-center w-fit">
+                Ambalan Jenderal Soedirman & Raden Dewi Sartika
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 sm:gap-6 w-full max-w-[500px]">
+                <div class="aspect-[4/3] bg-gray-800 rounded-xl overflow-hidden border-2 border-[#b8860b] shadow-lg hover:scale-105 transition-transform duration-300">
+                    <img src="k1.jpg" alt="Kegiatan 1" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-[4/3] bg-gray-800 rounded-xl overflow-hidden border-2 border-[#b8860b] shadow-lg hover:scale-105 transition-transform duration-300">
+                    <img src="k2.jpg" alt="Kegiatan 2" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-[4/3] bg-gray-800 rounded-xl overflow-hidden border-2 border-[#b8860b] shadow-lg relative hover:scale-105 transition-transform duration-300">
+                    <img src="k3.jpg" alt="Musyam" class="w-full h-full object-cover">
+                    <div class="absolute top-2 left-3">
+                        <span class="text-xs sm:text-sm text-white font-bold tracking-wider drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]"></span>
+                    </div>
+                </div>
+                <div class="aspect-[4/3] bg-gray-800 rounded-xl overflow-hidden border-2 border-[#b8860b] shadow-lg relative hover:scale-105 transition-transform duration-300">
+                    <img src="k4.jpg" alt="Kegiatan" class="w-full h-full object-cover">
+                    <div class="absolute top-2 left-3">
+                        <span class="text-xs sm:text-sm text-white font-bold tracking-wider drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- KANAN: Form Pendaftaran -->
+        <div class="w-full md:w-[400px] lg:w-[420px] shrink-0 h-fit self-center mt-8 lg:mt-0">
+            <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-8 sm:p-10 shadow-2xl relative">
+                <h2 class="text-2xl sm:text-3xl font-black text-center mb-3 tracking-wide leading-tight text-white drop-shadow-md">
+                    GABUNG BERSAMA<br>JENSDIKA!!
+                </h2>
+                
+                <hr class="border-t border-white/30 my-5 w-full">
+                
+                <p class="text-center text-sm sm:text-base italic mb-8 text-white/90">Isi data. Langsung gabung!</p>
+
+                <form action="#" method="POST" class="flex flex-col gap-5">
+                    <input type="text" name="nama" placeholder="Nama" class="w-full px-5 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/80 focus:outline-none focus:bg-white/30 focus:border-white/60 focus:ring-1 focus:ring-white/50 transition-all shadow-inner" required>
+                    
+                    <input type="tel" name="no_hp" placeholder="No. HP" class="w-full px-5 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/80 focus:outline-none focus:bg-white/30 focus:border-white/60 focus:ring-1 focus:ring-white/50 transition-all shadow-inner" required>
+                    
+                    <select name="jurusan" class="w-full px-5 py-3 rounded-lg bg-white/20 border border-white/30 text-white focus:outline-none focus:bg-white/30 focus:border-white/60 focus:ring-1 focus:ring-white/50 transition-all shadow-inner" required>
+                        <option value="" disabled selected class="bg-[#6c4622] text-white">Pilih Jurusan</option>
+                        <option value="PPLG" class="bg-[#6c4622] text-white">PPLG</option>
+                        <option value="TPFL" class="bg-[#6c4622] text-white">TPFL</option>
+                        <option value="Broadcast" class="bg-[#6c4622] text-white">Broadcast</option>
+                        <option value="TO" class="bg-[#6c4622] text-white">TO</option>
+                        <option value="Animasi" class="bg-[#6c4622] text-white">Animasi</option>
+                    </select>
+                    
+                    <button type="submit" class="w-full bg-[#4a3329]/95 hover:bg-[#38261e] border border-white/20 text-white font-bold py-3.5 rounded-lg mt-2 transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:-translate-y-0.5">
+                        Daftar
+                    </button>
+                </form>
+
+                <div class="flex justify-center gap-6 mt-8">
+                    <a href="#" class="text-white/80 hover:text-white transition-colors transform hover:scale-110">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="#" class="text-white/80 hover:text-white transition-colors transform hover:scale-110">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.928l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.928h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Login Sederhana -->
+    <script>
+        function loginAdmin() {
+            let user = prompt("Masukkan Username Admin:");
+            if (user === "ambalan") {
+                let pw = prompt("Masukkan Password:");
+                if (pw === "jndk321@") {
+                    alert("Login berhasil! Mengalihkan ke halaman admin...");
+                    window.location.href = "admin.html";
+                } else if (pw !== null) {
+                    alert("Password salah!");
+                }
+            } else if (user !== null) {
+                alert("Username salah!");
+            }
+        }
+    </script>
+</body>
+</html>
